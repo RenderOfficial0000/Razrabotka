@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+*venv*/
+
+# Flask
+instance/
+*.db
+*.sqlite
+*.sqlite3
+flask.log
+*.pid
+
+# PyCharm / IDE
+.idea/
+*.iml
+
+# ОС
+.DS_Store
+Thumbs.db

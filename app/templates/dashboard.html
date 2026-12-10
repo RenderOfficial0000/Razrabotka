@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Личный кабинет</title></head>
+<body>
+    <h1>Привет, {{ user.username }}!</h1>
+    <p>Это закрытая страница, доступная только авторизованным пользователям.</p>
+    {% if user.is_admin %}
+        <p><a href="{{ url_for('admin_panel') }}">Перейти в админку</a></p>
+    {% endif %}
+    <p><a href="{{ url_for('logout') }}">Выйти</a></p>
+</body>
+</html>
