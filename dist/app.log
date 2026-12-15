@@ -1,0 +1,100 @@
+2026-12-14 19:45:09,584 ERROR: Exception on / [GET] [in flask\app.py:875]
+Traceback (most recent call last):
+  File "sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+  File "sqlalchemy\engine\default.py", line 1192, in do_execute
+sqlite3.OperationalError: no such table: user
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "flask\app.py", line 1511, in wsgi_app
+  File "flask\app.py", line 919, in full_dispatch_request
+  File "flask\app.py", line 917, in full_dispatch_request
+  File "flask\app.py", line 902, in dispatch_request
+  File "app\routes.py", line 94, in index
+  File "flask\templating.py", line 151, in render_template
+  File "flask\templating.py", line 128, in _render
+  File "flask\app.py", line 530, in update_template_context
+  File "app\__init__.py", line 58, in inject_user
+  File "app\repositories\user_repository.py", line 8, in get_by_id
+  File "<sqlalchemy generated warned() wrapper for sqlalchemy.orm.query.Query.get>", line 2, in get
+    return target(fn, self, ident)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "sqlalchemy\util\deprecations.py", line 386, in warned
+  File "sqlalchemy\orm\query.py", line 1139, in get
+  File "sqlalchemy\orm\query.py", line 1148, in _get_impl
+  File "sqlalchemy\orm\session.py", line 4121, in _get_impl
+  File "sqlalchemy\orm\loading.py", line 704, in _load_on_pk_identity
+  File "sqlalchemy\orm\session.py", line 2555, in execute
+  File "sqlalchemy\orm\session.py", line 2445, in _execute_internal
+  File "sqlalchemy\orm\context.py", line 367, in orm_execute_statement
+  File "sqlalchemy\engine\base.py", line 1494, in execute
+  File "sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+  File "sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+  File "sqlalchemy\engine\base.py", line 1868, in _execute_context
+  File "sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+  File "sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+  File "sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+  File "sqlalchemy\engine\default.py", line 1192, in do_execute
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: user
+[SQL: SELECT user.id, user.username, user.password_hash, user.is_admin 
+FROM user 
+WHERE user.id = ?]
+[parameters: (2,)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-14 19:45:09,647 ERROR: Exception on / [GET] [in flask\app.py:875]
+Traceback (most recent call last):
+  File "sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+  File "sqlalchemy\engine\default.py", line 1192, in do_execute
+sqlite3.OperationalError: no such table: user
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "flask\app.py", line 1511, in wsgi_app
+  File "flask\app.py", line 919, in full_dispatch_request
+  File "flask\app.py", line 917, in full_dispatch_request
+  File "flask\app.py", line 902, in dispatch_request
+  File "app\routes.py", line 94, in index
+  File "flask\templating.py", line 151, in render_template
+  File "flask\templating.py", line 128, in _render
+  File "flask\app.py", line 530, in update_template_context
+  File "app\__init__.py", line 58, in inject_user
+  File "app\repositories\user_repository.py", line 8, in get_by_id
+  File "<sqlalchemy generated warned() wrapper for sqlalchemy.orm.query.Query.get>", line 2, in get
+    return target(fn, self, ident)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "sqlalchemy\util\deprecations.py", line 386, in warned
+  File "sqlalchemy\orm\query.py", line 1139, in get
+  File "sqlalchemy\orm\query.py", line 1148, in _get_impl
+  File "sqlalchemy\orm\session.py", line 4121, in _get_impl
+  File "sqlalchemy\orm\loading.py", line 704, in _load_on_pk_identity
+  File "sqlalchemy\orm\session.py", line 2555, in execute
+  File "sqlalchemy\orm\session.py", line 2445, in _execute_internal
+  File "sqlalchemy\orm\context.py", line 367, in orm_execute_statement
+  File "sqlalchemy\engine\base.py", line 1494, in execute
+  File "sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+  File "sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+  File "sqlalchemy\engine\base.py", line 1868, in _execute_context
+  File "sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+  File "sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+  File "sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+  File "sqlalchemy\engine\default.py", line 1192, in do_execute
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: user
+[SQL: SELECT user.id, user.username, user.password_hash, user.is_admin 
+FROM user 
+WHERE user.id = ?]
+[parameters: (2,)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-14 19:50:06,419 INFO: TaskFlow startup [in app\__init__.py:51]
+2026-12-14 19:54:13,429 INFO: HUW startup [in app\__init__.py:51]
+2026-12-14 19:54:58,676 INFO: HUW startup [in app\__init__.py:51]
+2026-12-14 19:55:32,500 INFO: HUW startup [in app\__init__.py:51]
+2026-12-14 19:59:17,744 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 14:33:32,444 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 14:46:44,209 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 14:55:47,080 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 14:58:19,994 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 14:59:54,070 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 15:02:11,402 INFO: HUW startup [in app\__init__.py:51]
+2026-12-15 15:06:43,873 INFO: HUW startup [in app\__init__.py:51]

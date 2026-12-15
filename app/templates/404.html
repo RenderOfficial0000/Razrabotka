@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}404 — Не найдено{% endblock %}
+{% block content %}
+<div class="auth-container">
+    <h1>404</h1>
+    <p style="text-align:center; margin-bottom:1rem;">Страница не найдена.</p>
+    <a href="{{ url_for('index') }}" class="btn-primary" style="display:block; text-align:center; text-decoration:none;">На главную</a>
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Админ-панель{% endblock %}
+{% block content %}
+<div class="admin-container">
+    <h1>Панель администратора</h1>
+    <p>Управление пользователями и проектами.</p>
+    <div class="admin-cards">
+        <div class="admin-card">
+            <h3>Пользователи</h3>
+            <p>{{ user_count }}</p>
+        </div>
+        <div class="admin-card">
+            <h3>Задачи</h3>
+            <p>{{ task_count }}</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
